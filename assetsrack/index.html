@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assets Rack - Privacy Policy</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #fafafa;
+        }
+
+        header {
+            background: linear-gradient(135deg, #172038 0%, #0f1529 100%);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        header h1 { font-size: 2.5em; margin-bottom: 10px; }
+        header p { font-size: 1.2em; opacity: 0.9; }
+
+        .container { max-width: 900px; margin: 0 auto; padding: 40px 20px; }
+
+        section {
+            background: white;
+            margin: 30px 0;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        h2 { color: #1f6f4a; margin-bottom: 15px; font-size: 1.8em; }
+        h3 { color: #172038; margin-top: 24px; margin-bottom: 10px; font-size: 1.3em; }
+        p { margin-bottom: 15px; line-height: 1.8; }
+        ul { margin-left: 20px; margin-bottom: 15px; }
+        li { margin-bottom: 10px; }
+        .muted { color: #666; font-size: 0.95em; }
+
+        table { width: 100%; border-collapse: collapse; margin: 10px 0 20px; font-size: 0.95em; }
+        th, td { text-align: left; padding: 10px; border-bottom: 1px solid #eee; vertical-align: top; }
+        th { background: #f4f7f5; color: #172038; }
+
+        nav {
+            background: white;
+            padding: 15px 0;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav ul {
+            max-width: 900px;
+            margin: 0 auto;
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            padding: 0 20px;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+
+        nav li { margin: 0; }
+        nav a { color: #1f6f4a; text-decoration: none; font-weight: 500; }
+        nav a:hover { color: #172038; }
+
+        footer {
+            text-align: center;
+            padding: 30px 20px;
+            color: #666;
+            border-top: 1px solid #ddd;
+            margin-top: 40px;
+        }
+
+        .contact-box {
+            background: #eef6f1;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        .contact-box p { margin-bottom: 5px; }
+        .contact-box a { color: #1f6f4a; text-decoration: none; }
+        .contact-box a:hover { text-decoration: underline; }
+
+        @media (max-width: 600px) {
+            header h1 { font-size: 1.8em; }
+            nav ul { gap: 15px; }
+            section { padding: 20px; }
+            th, td { padding: 8px 6px; }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="#privacy">Privacy</a></li>
+            <li><a href="#support">Support</a></li>
+        </ul>
+    </nav>
+
+    <header>
+        <h1>Assets Rack</h1>
+        <p>Your net worth, kept on your device</p>
+    </header>
+
+    <div class="container">
+        <section id="privacy">
+            <h2>Privacy Policy</h2>
+            <p class="muted">Effective 13 December 2026</p>
+
+            <h3>Summary</h3>
+            <ul>
+                <li>There is no Assets Rack account and no sign-in.</li>
+                <li>Your accounts, balances, holdings and history are stored on your device. We never receive them.</li>
+                <li>No analytics, no advertising, no tracking, and we never sell or share your data.</li>
+                <li>To fetch prices and exchange rates, the app sends ticker symbols, ISINs and currency codes to market data services. It never sends your quantities, balances or account names.</li>
+            </ul>
+
+            <h3>Data you enter</h3>
+            <p>Everything you add to Assets Rack (account names, institutions, balances, holdings, cost basis, balance history and projection settings) is stored only in the app's storage on your device. The home screen widget reads your net worth and today's change from storage shared between the app and the widget on the same device.</p>
+            <p>We, Blackforest Apps, have no server that stores your financial data, and we cannot see it.</p>
+
+            <h3>Market data and exchange rates</h3>
+            <p>To keep prices and totals up to date, the app contacts the following services directly from your device. Each request contains only what's listed, along with the information every internet request carries, such as your IP address.</p>
+            <table>
+                <tr><th>Service</th><th>What is sent</th><th>Why</th></tr>
+                <tr><td>Yahoo Finance</td><td>Ticker symbols of your holdings</td><td>Latest prices</td></tr>
+                <tr><td>Tradegate Exchange</td><td>ISINs of holdings you price via Tradegate</td><td>Latest prices</td></tr>
+                <tr><td>Frankfurter (frankfurter.app)</td><td>Currency codes</td><td>Exchange rates</td></tr>
+                <tr><td>Our search service on Google Firebase, which forwards to Finnhub</td><td>The text you type when searching for a stock</td><td>Finding tickers and ISINs</td></tr>
+            </table>
+            <p>These services handle requests under their own privacy policies. They don't receive your quantities, balances, account names or any way to identify you personally.</p>
+
+            <h3>App integrity and settings (Google Firebase)</h3>
+            <p>The app uses two Firebase services from Google:</p>
+            <ul>
+                <li><strong>App Check</strong> uses Apple's App Attest to confirm that requests to our search service come from the genuine app. It doesn't send personal information.</li>
+                <li><strong>Remote Config</strong> downloads app settings, such as whether a feature is switched on. To do this, Firebase creates a random installation identifier that isn't linked to you or your financial data.</li>
+            </ul>
+            <p>We don't use Firebase Analytics, Crashlytics or any other analytics or crash-reporting service.</p>
+
+            <h3>Statement scanning</h3>
+            <p>If you choose to fill in an account from a screenshot, the image you pick is read entirely on your device. Text recognition uses Apple's Vision framework and field extraction uses Apple Intelligence on-device models. The image and its text never leave your device, and the app only sees the image you select.</p>
+
+            <h3>Face ID and passcode lock</h3>
+            <p>If you turn on the app lock, iOS handles Face ID, Touch ID or your passcode. The app only learns whether unlocking succeeded. It never sees your biometric data.</p>
+
+            <h3>Backups and imports</h3>
+            <p>Exporting a backup creates a file that you save or share wherever you choose, for example Files or iCloud Drive. Anyone with that file can read your data, so keep it somewhere safe. Imported files are read on your device only.</p>
+
+            <h3>Deleting your data</h3>
+            <p>You can delete any account or holding in the app at any time. Deleting the app removes all of its data from your device. Backup files you exported are not affected and must be deleted separately.</p>
+
+            <h3>Children</h3>
+            <p>Assets Rack is not directed at children and doesn't knowingly collect any information from anyone.</p>
+
+            <h3>Not financial advice</h3>
+            <p>Prices may be delayed or inaccurate, and projections are estimates based on the assumptions you enter. Nothing in the app is financial advice.</p>
+
+            <h3>Changes to this policy</h3>
+            <p>If we change how the app handles data, we'll update this page and the effective date above.</p>
+
+            <div class="contact-box">
+                <p>Questions about privacy? <a href="mailto:blackforestapps@gmail.com">blackforestapps@gmail.com</a></p>
+            </div>
+        </section>
+
+        <section id="support">
+            <h2>Support &amp; Contact</h2>
+            <p>For questions, suggestions or problems with Assets Rack, email us. For bug reports, please include your iOS version, your device model and the steps that lead to the issue.</p>
+            <div class="contact-box">
+                <p><strong>Email Support</strong></p>
+                <p><a href="mailto:blackforestapps@gmail.com">blackforestapps@gmail.com</a></p>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Blackforest Apps. All rights reserved.</p>
+    </footer>
+</body>
+</html>
