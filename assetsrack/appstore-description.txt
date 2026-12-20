@@ -1,0 +1,54 @@
+ASSETS RACK — App Store text
+
+=== SUBTITLE (max 30) ===
+Net Worth & Portfolio Tracker
+
+=== PROMOTIONAL TEXT (max 170) ===
+See your whole net worth in one place: bank accounts, investments, pensions, property and debts, in any currency. Private by design, with no sign-up and no ads.
+
+=== KEYWORDS (max 100, comma-separated, no spaces) ===
+net worth,wealth,portfolio,stocks,investment,pension,savings,mortgage,isa,currency,finance,money,etf
+
+=== DESCRIPTION (max 4000) ===
+Know what you're worth, at a glance.
+
+Assets Rack brings every account you own and owe into one clear picture: cash, savings, investments, pensions, property, mortgages, loans and credit cards. Add your accounts once and watch your net worth grow over time.
+
+No sign-up. No bank logins. No ads. Your data stays on your device and in your own iCloud.
+
+YOUR NET WORTH, ALWAYS UP TO DATE
+• One headline number for everything you own minus everything you owe
+• Today's change, plus week, month and year comparisons
+• A history chart that shows how each part of your wealth has moved
+
+INVESTMENTS WITH REAL PRICES
+• Add stocks and ETFs by ticker or ISIN, with search built in
+• Prices refresh automatically, including European listings via Tradegate
+• See each holding's value, daily move and your overall gain against what you paid in
+
+EVERY CURRENCY, ONE TOTAL
+• Hold accounts in pounds, euros, dollars and more
+• Everything converts to your chosen base currency using daily exchange rates
+
+PLAN AHEAD
+• Project your net worth years into the future
+• Set your own growth rates for cash, investments, pensions and property, plus income, spending and debt paydown
+
+ON YOUR HOME SCREEN
+• A widget shows your net worth and today's change without opening the app
+
+PRIVATE BY DESIGN
+• No account to create and no bank credentials, ever
+• Data is stored on your device and synced through your own private iCloud
+• Optional Face ID lock
+• No analytics, no tracking, no ads
+
+YOUR DATA, YOUR WAY
+• Export a full backup and restore it any time
+• Import accounts and holdings from a spreadsheet (CSV)
+• Not ready to add your own numbers? Try it with sample data first
+
+Assets Rack is for tracking and planning only. It isn't financial advice, and prices may be delayed.
+
+Questions or ideas? blackforestapps@gmail.com
+Privacy Policy: https://kshdeo.github.io/BlackforestApps/assetsrack/
